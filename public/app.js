@@ -24,6 +24,7 @@ const writeStore = (key, value) => {
   try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* Storage may be disabled. */ }
 };
 async function api(path, options = {}) {
+  if (window.TrubMetExportDemo) return window.TrubMetExportDemo(path, options);
   const headers = { ...options.headers };
   if (options.body) headers["Content-Type"] = "application/json";
   const response = await fetch(path, { ...options, headers, body: options.body ? JSON.stringify(options.body) : undefined });
@@ -96,10 +97,13 @@ function renderCatalog() {
     const visual = el("div", "product-visual");
     const image = el("img");
     const fallback = p.category === "Полимерные" ? "pipe-polymer.svg" : p.category === "Профильные" ? "pipe-profile.svg" : "pipe-steel.svg";
-    image.src = /^\/assets\/[a-zA-Z0-9_.-]+$/.test(p.image || "") ? p.image : "/assets/" + fallback;
+    const assetPath = /^\/assets\/[a-zA-Z0-9_.-]+$/.test(p.image || "") ? p.image : "/assets/" + fallback;
+    image.src = window.TrubMetExportDemo ? "." + assetPath : assetPath;
     image.alt = "";
     image.loading = "lazy";
-    image.addEventListener("error", () => { if (!image.src.endsWith("/" + fallback)) image.src = "/assets/" + fallback; });
+    image.addEventListener("error", () => {
+      if (!image.src.endsWith("/" + fallback)) image.src = (window.TrubMetExportDemo ? "." : "") + "/assets/" + fallback;
+    });
     visual.append(image);
     const body = el("div", "product-body");
     body.append(el("div", "product-meta", categoryLabels[p.category] || p.category));

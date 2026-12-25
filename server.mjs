@@ -4,6 +4,7 @@ import { timingSafeEqual } from 'node:crypto';
 import { readFile, mkdir } from 'node:fs/promises';
 import { dirname, extname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { seedRows } from './catalog.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const publicDir = join(root, 'public');
@@ -34,14 +35,7 @@ if (!db.prepare("SELECT 1 FROM settings WHERE key='seeded'").get()) {
   db.exec('BEGIN');
   try {
     const insert = db.prepare('INSERT INTO products (name,category,material,diameter,price_ru,price_kz,stock,description,image) VALUES (?,?,?,?,?,?,?,?,?)');
-    for (const row of [
-      ['Труба стальная электросварная', 'Стальные', 'Сталь 20', '57 мм', 780, 4250, 240, 'Для инженерных сетей и промышленных конструкций. ГОСТ 10704-91.', '/assets/pipe-steel.svg'],
-      ['Труба профильная квадратная', 'Профильные', 'Сталь', '40 × 40 мм', 560, 3050, 180, 'Прочный профиль для каркасов, ограждений и металлоконструкций.', '/assets/pipe-profile.svg'],
-      ['Труба ПНД для водоснабжения', 'Полимерные', 'ПЭ 100', '32 мм', 210, 1150, 350, 'Напорная полиэтиленовая труба для холодного водоснабжения.', '/assets/pipe-polymer.svg'],
-      ['Труба стальная бесшовная', 'Стальные', 'Сталь 20', '89 мм', 1650, 9000, 120, 'Горячедеформированная труба для промышленного применения.', '/assets/pipe-steel.svg'],
-      ['Труба профильная прямоугольная', 'Профильные', 'Сталь', '60 × 40 мм', 790, 4300, 160, 'Прямоугольный профиль для строительных конструкций.', '/assets/pipe-profile.svg'],
-      ['Труба ПНД напорная', 'Полимерные', 'ПЭ 100', '63 мм', 470, 2550, 210, 'Напорная труба для наружных водопроводных сетей.', '/assets/pipe-polymer.svg']
-    ]) insert.run(...row);
+    for (const row of seedRows) insert.run(...row);
     db.prepare("INSERT INTO settings VALUES ('seeded','1')").run();
     db.exec('COMMIT');
   } catch (e) { db.exec('ROLLBACK'); throw e; }
