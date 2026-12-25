@@ -1,0 +1,13 @@
+{
+  "name": "truboprof-market",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Каталог труб для России и Казахстана",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "art": "node make_art.mjs"
+  }
+}

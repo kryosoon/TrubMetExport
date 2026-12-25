@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ed">
+  <meta name="description" content="Каталог стальных, профильных и полимерных труб для России и Казахстана.">
+  <title>Трубопроф — каталог труб</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.2 11h11.3l2-8H6M9 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm9 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 10h8M8 13h5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18 5-5 5-13 0-18Z"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h13v11H2zM15 10h4l3 4v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 2 8 3v7c0 5-4 8-8 10-4-2-8-5-8-10V5l8-3Z"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8l10-5Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="header-inner page-shell">
+      <a class="brand" href="#top" aria-label="Трубопроф, на главную">
+        <svg class="brand-mark" viewBox="0 0 42 42" aria-hidden="true"><path fill="currentColor" d="M21 2 39 12v18L21 40 3 30V12L21 2Zm0 6L8 15v12l13 7 13-7V15L21 8Z"/><path fill="currentColor" d="m12 17 9-5 9 5-9 5-9-5Zm0 5 9 5 9-5v5l-9 5-9-5v-5Z"/></svg>
+        <span class="brand-name">ТРУБОПРОФ<span class="brand-caption">Промышленные трубы</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация"><a href="#catalog">Каталог</a><a href="#delivery">Доставка</a></nav>
+      <div class="header-actions">
+        <label class="country-control" for="country-select"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg><span class="sr-only">Страна доставки</span><select id="country-select"><option value="RU">Россия</option><option value="KZ">Казахстан</option></select></label>
+        <button class="icon-button cart-trigger" id="cart-open" type="button" aria-label="Открыть корзину"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg><span class="cart-label">Корзина</span><span id="cart-count" class="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner page-shell">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> ПРОМЫШЛЕННЫЙ КАТАЛОГ</div>
+          <h1 class="hero-title" id="hero-title">Трубы для ваших <span>проектов</span></h1>
+          <p class="hero-description">Стальные и полимерные трубы для строительства, производства и инженерных систем. Поставки по России и Казахстану.</p>
+          <div class="hero-actions"><a class="button button-primary primary-button" href="#catalog">Смотреть каталог <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="button button-secondary secondary-button" href="#delivery">Условия доставки</a></div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><img src="/assets/hero-pipes.svg" alt=""></div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Поставка и доставка">
+      <div class="trust-inner page-shell">
+        <div class="trust-item"><span class="trust-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span><div><strong>Разные материалы</strong><span>Сталь и полимеры</span></div></div>
+        <div class="trust-item"><span class="trust-icon"><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg></span><div><strong>Две страны</strong><span>Россия и Казахстан</span></div></div>
+        <div class="trust-item"><span class="trust-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span><div><strong>Помощь с выбором</strong><span>Напишите нам в чат</span></div></div>
+      </div>
+    </section>
+
+    <section class="catalog catalog-section page-shell" id="catalog" aria-labelledby="catalog-title">
+      <div class="section-heading"><div><div class="section-kicker">АССОРТИМЕНТ</div><h2 id="catalog-title">Каталог труб</h2></div></div>
+      <div class="catalog-toolbar">
+        <div class="filter-list" id="category-filters" aria-label="Категории труб">
+          <button class="filter-chip active" type="button" data-category="all" aria-pressed="true">Все трубы</button>
+          <button class="filter-chip" type="button" data-category="Стальные" aria-pressed="false">Стальные</button>
+          <button class="filter-chip" type="button" data-category="Профильные" aria-pressed="false">Профильные</button>
+          <button class="filter-chip" type="button" data-category="Полимерные" aria-pressed="false">Полимерные</button>
+        </div>
+        <label class="search-box search-wrap" for="search-input"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="sr-only">Поиск труб</span><input id="search-input" type="search" placeholder="Поиск по каталогу"></label>
+      </div>
+      <div id="product-grid" class="product-grid" aria-live="polite"></div>
+    </section>
+    <section class="delivery-section page-shell" id="delivery">
+      <div class="section-kicker">ПОСТАВКА</div>
+      <h2>Доставка по России и Казахстану</h2>
+      <p>Выберите страну в верхней части страницы, чтобы увидеть цены в местной валюте. После оформления заказа укажите контакт для согласования доставки.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-inner page-shell"><span>Трубопроф · Каталог труб</span><button type="button" class="footer-admin" id="admin-open"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg> Управление каталогом</button></div></footer>
+
+  <aside class="drawer cart-drawer" id="cart-drawer" aria-labelledby="cart-title" hidden>
+    <div class="drawer-header"><h2 id="cart-title">Корзина</h2><button id="cart-close" type="button" class="icon-button" aria-label="Закрыть корзину"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+    <div class="drawer-body drawer-content" id="cart-items"></div>
+    <div class="drawer-footer"><div class="cart-summary"><span>Итого</span><strong id="cart-total">0 ₽</strong></div><button id="checkout-btn" class="button button-primary primary-button" type="button">Оформить заказ <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+  </aside>
+
+  <button type="button" class="chat-trigger" id="chat-open" aria-label="Открыть чат" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><span>Чат</span></button>
+  <section class="chat-panel" id="chat-panel" aria-labelledby="chat-title" hidden>
+    <div class="chat-header"><div><strong id="chat-title">Чат магазина</strong><span>Сообщения покупателей</span></div><button id="chat-close" type="button" class="icon-button" aria-label="Закрыть чат"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+    <div class="chat-messages" id="chat-messages" aria-live="polite"></div>
+    <form class="chat-form" id="chat-form"><label class="sr-only" for="chat-input">Сообщение</label><input id="chat-input" name="message" maxlength="1000" placeholder="Напишите сообщение…" required><button type="submit" class="icon-button" aria-label="Отправить сообщение"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></form>
+  </section>
+
+  <dialog class="dialog admin-dialog" id="admin-dialog" aria-labelledby="admin-title">
+    <div class="drawer-header"><h2 id="admin-title">Управление каталогом</h2><button id="admin-close" type="button" class="icon-button" aria-label="Закрыть управление"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+    <form id="admin-login-form" class="admin-form"><label class="form-field" for="admin-token">Ключ администратора<input id="admin-token" name="token" type="password" autocomplete="current-password" required></label><button type="submit" class="button button-primary primary-button">Войти</button></form>
+    <div id="admin-panel" hidden>
+      <form id="admin-form" class="admin-form">
+        <h3>Добавить трубу</h3>
+        <label class="form-field">Название<input name="name" required maxlength="120"></label>
+        <label class="form-field">Категория<select name="category"><option>Стальные</option><option>Профильные</option><option>Полимерные</option></select></label>
+        <label class="form-field">Материал<input name="material" required maxlength="80"></label>
+        <label class="form-field">Размер, например 57 мм<input name="diameter" required maxlength="40"></label>
+        <label class="form-field">Цена за метр в России, ₽<input name="priceRU" type="number" min="1" step="1" required></label>
+        <label class="form-field">Цена за метр в Казахстане, ₸<input name="priceKZ" type="number" min="1" step="1" required></label>
+        <label class="form-field">Остаток, м<input name="stock" type="number" min="0" step="1" required></label>
+        <label class="form-field">Описание<textarea name="description" maxlength="1000" rows="3" required></textarea></label>
+        <button type="submit" class="button button-primary primary-button">Добавить товар</button>
+      </form>
+      <h3>Товары</h3><div id="admin-products" class="admin-products"></div>
+      <h3>Заказы</h3><div id="admin-orders" class="admin-orders" aria-live="polite"></div>
+      <button id="admin-logout" type="button" class="button button-secondary secondary-button">Выйти</button>
+    </div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite" class="toast" hidden></div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370"><defs>
+<linearGradient id="metal" x1="0" y1="0" x2="0.12" y2="1" gradientUnits="objectBoundingBox">
+<stop stop-color="#313c44"/><stop offset=".13" stop-color="#86949d"/><stop offset=".24" stop-color="#c2cbd0"/><stop offset=".39" stop-color="#77858e"/><stop offset=".61" stop-color="#47545e"/><stop offset=".85" stop-color="#252e36"/><stop offset="1" stop-color="#46515a"/>
+</linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#d8dfe1"/><stop offset=".35" stop-color="#84949d"/><stop offset=".7" stop-color="#4a5962"/><stop offset="1" stop-color="#a4b0b6"/></linearGradient>
+<radialGradient id="inside" cx=".65" cy=".35" r=".8"><stop stop-color="#10171c"/><stop offset=".66" stop-color="#1e2930"/><stop offset="1" stop-color="#52616a"/></radialGradient>
+<linearGradient id="poly" x1="0" y1="0" x2=".1" y2="1"><stop stop-color="#242b30"/><stop offset=".22" stop-color="#60686d"/><stop offset=".4" stop-color="#343c42"/><stop offset="1" stop-color="#171d22"/></linearGradient>
+</defs><defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#84949c" stroke-opacity=".16" stroke-width="1"/></pattern><linearGradient id="fade"><stop stop-color="#1b242b" stop-opacity="0"/><stop offset=".4" stop-color="#1b242b" stop-opacity=".1"/><stop offset="1" stop-color="#1b242b" stop-opacity="0"/></linearGradient></defs><rect width="760" height="370" fill="url(#grid)"/><g fill="none" stroke="#a2adb2" stroke-opacity=".35"><circle cx="470" cy="186" r="142" stroke-dasharray="3 7"/><path d="M250 305L724 80 M278 329L750 103" stroke-dasharray="5 6"/></g><g><path d="M384 77 L639 -3 A38 56 0 0 1 639 109 L384 189 Z" fill="url(#metal)" stroke="#303a42" stroke-width="1.2"/>
+ <path d="M393.5 83.7 L648.5 3.7" stroke="#e2e8e9" opacity=".27" stroke-width="1.6"/>
+ <ellipse cx="384" cy="133" rx="38" ry="56" fill="url(#rim)" stroke="#64737d" stroke-width="1"/>
+ <ellipse cx="384" cy="133" rx="28.9" ry="44.8" fill="url(#inside)" stroke="#29343b" stroke-width="1"/>
+ <path d="M355.9 139.7 A28.9 44.8 0 0 0 408.7 157.1" fill="none" stroke="#75828a" opacity=".55"/></g><g><path d="M470 113 L725 33 A38 56 0 0 1 725 145 L470 225 Z" fill="url(#metal)" stroke="#303a42" stroke-width="1.2"/>
+ <path d="M479.5 119.7 L734.5 39.7" stroke="#e2e8e9" opacity=".27" stroke-width="1.6"/>
+ <ellipse cx="470" cy="169" rx="38" ry="56" fill="url(#rim)" stroke="#64737d" stroke-width="1"/>
+ <ellipse cx="470" cy="169" rx="28.9" ry="44.8" fill="url(#inside)" stroke="#29343b" stroke-width="1"/>
+ <path d="M441.9 175.7 A28.9 44.8 0 0 0 494.7 193.1" fill="none" stroke="#75828a" opacity=".55"/></g><g><path d="M298 113 L553 33 A38 56 0 0 1 553 145 L298 225 Z" fill="url(#metal)" stroke="#303a42" stroke-width="1.2"/>
+ <path d="M307.5 119.7 L562.5 39.7" stroke="#e2e8e9" opacity=".27" stroke-width="1.6"/>
+ <ellipse cx="298" cy="169" rx="38" ry="56" fill="url(#rim)" stroke="#64737d" stroke-width="1"/>
+ <ellipse cx="298" cy="169" rx="28.9" ry="44.8" fill="url(#inside)" stroke="#29343b" stroke-width="1"/>
+ <path d="M269.9 175.7 A28.9 44.8 0 0 0 322.7 193.1" fill="none" stroke="#75828a" opacity=".55"/></g><g><path d="M340 181 L595 101 A38 56 0 0 1 595 213 L340 293 Z" fill="url(#metal)" stroke="#303a42" stroke-width="1.2"/>
+ <path d="M349.5 187.7 L604.5 107.7" stroke="#e2e8e9" opacity=".27" stroke-width="1.6"/>
+ <ellipse cx="340" cy="237" rx="38" ry="56" fill="url(#rim)" stroke="#64737d" stroke-width="1"/>
+ <ellipse cx="340" cy="237" rx="28.9" ry="44.8" fill="url(#inside)" stroke="#29343b" stroke-width="1"/>
+ <path d="M311.9 243.7 A28.9 44.8 0 0 0 364.7 261.1" fill="none" stroke="#75828a" opacity=".55"/></g><g><path d="M426 218 L681 138 A38 56 0 0 1 681 250 L426 330 Z" fill="url(#metal)" stroke="#303a42" stroke-width="1.2"/>
+ <path d="M435.5 224.7 L690.5 144.7" stroke="#e2e8e9" opacity=".27" stroke-width="1.6"/>
+ <ellipse cx="426" cy="274" rx="38" ry="56" fill="url(#rim)" stroke="#64737d" stroke-width="1"/>
+ <ellipse cx="426" cy="274" rx="28.9" ry="44.8" fill="url(#inside)" stroke="#29343b" stroke-width="1"/>
+ <path d="M397.9 280.7 A28.9 44.8 0 0 0 450.7 298.1" fill="none" stroke="#75828a" opacity=".55"/></g><g><path d="M512 182 L747 108 A38 56 0 0 1 747 220 L512 294 Z" fill="url(#metal)" stroke="#303a42" stroke-width="1.2"/>
+ <path d="M521.5 188.7 L756.5 114.7" stroke="#e2e8e9" opacity=".27" stroke-width="1.6"/>
+ <ellipse cx="512" cy="238" rx="38" ry="56" fill="url(#rim)" stroke="#64737d" stroke-width="1"/>
+ <ellipse cx="512" cy="238" rx="28.9" ry="44.8" fill="url(#inside)" stroke="#29343b" stroke-width="1"/>
+ <path d="M483.9 244.7 A28.9 44.8 0 0 0 536.7 262.1" fill="none" stroke="#75828a" opacity=".55"/></g><g fill="#a7b1b6" font-family="monospace" font-size="10" letter-spacing="1"><text x="28" y="343">PIPE SYSTEMS / 01</text><text x="626" y="345">SECTION A–A</text></g></svg>
