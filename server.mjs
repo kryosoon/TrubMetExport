@@ -214,6 +214,6 @@ const server = http.createServer(async (req, res) => {
 const port = Number(process.env.PORT || 3000);
 const host = process.env.HOST || '127.0.0.1';
 server.listen(port, host, () => {
-  console.log('Pipe Market: http://' + host + ':' + port);
+  console.log('TrubMetExport: http://' + host + ':' + port);
   if (!process.env.PIPE_ADMIN_TOKEN) console.warn('Используется демонстрационный ключ администратора. Задайте PIPE_ADMIN_TOKEN перед публикацией.');
 });
